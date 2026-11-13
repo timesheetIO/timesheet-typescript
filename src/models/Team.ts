@@ -21,6 +21,12 @@ export interface Team {
   image?: string;
   color?: number;
   projectSalaryVisibility?: number;
+  /** Emails members who are added to one of the team's projects. Off by default. */
+  emailProjectAssignment?: boolean;
+  /** Emails members whose role changes or who are removed from the team. On by default. */
+  emailMembershipChanges?: boolean;
+  /** Includes the team in its managers' weekly digest of members with no tracked time. On by default. */
+  emailTeamDigest?: boolean;
   permission?: TeamPermission;
   projects: number;
   members: number;
@@ -84,6 +90,12 @@ export interface TeamCreateRequest {
   image?: string;
   color?: number;
   projectSalaryVisibility?: number;
+  /** Emails members who are added to one of the team's projects. Off by default. */
+  emailProjectAssignment?: boolean;
+  /** Emails members whose role changes or who are removed from the team. On by default. */
+  emailMembershipChanges?: boolean;
+  /** Includes the team in its managers' weekly digest of members with no tracked time. On by default. */
+  emailTeamDigest?: boolean;
 }
 
 export interface TeamUpdateRequest {
@@ -93,6 +105,12 @@ export interface TeamUpdateRequest {
   image?: string;
   color?: number;
   projectSalaryVisibility?: number;
+  /** Emails members who are added to one of the team's projects. Off by default. */
+  emailProjectAssignment?: boolean;
+  /** Emails members whose role changes or who are removed from the team. On by default. */
+  emailMembershipChanges?: boolean;
+  /** Includes the team in its managers' weekly digest of members with no tracked time. On by default. */
+  emailTeamDigest?: boolean;
   deleted?: boolean;
 }
 
