@@ -38,7 +38,13 @@ export interface Task {
   expenses?: Expense[];
   notes?: Note[];
   duration?: number;
+  /** Breaks in seconds, logged and automatic: `duration - durationBreak` is the time without breaks. */
   durationBreak?: number;
+  /**
+   * The part of `durationBreak` the organization's break rules deducted because too little break
+   * was logged, in seconds. It has no start or end, so `pauses` doesn't contain it. Read-only.
+   */
+  durationBreakAutomatic?: number;
   salaryTotal?: string;
   salaryBreak?: string;
   expensesTotal?: string;

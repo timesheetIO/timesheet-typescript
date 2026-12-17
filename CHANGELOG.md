@@ -5,6 +5,13 @@ All notable changes to the Timesheet TypeScript SDK will be documented in this f
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+- `durationBreakAutomatic` on `Task`: the seconds of `durationBreak` that the organization's break
+  rules deducted because too little break was logged. This part has no start or end and is not in
+  `pauses`.
+
 ## [1.5.0] - 2026-11-10
 
 1.4.0 never reached npm, so this is the first published version with its PDF `title` on exports

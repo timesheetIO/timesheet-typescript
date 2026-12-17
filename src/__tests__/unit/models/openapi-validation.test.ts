@@ -107,6 +107,7 @@ describe('OpenAPI Specification Validation', () => {
         // Calculated fields
         duration: 'number',
         durationBreak: 'number',
+        durationBreakAutomatic: 'number',
         salaryTotal: 'number',
         salaryBreak: 'number',
         expensesTotal: 'number',
@@ -116,7 +117,7 @@ describe('OpenAPI Specification Validation', () => {
         salaryVisible: 'boolean',
       };
 
-      expect(Object.keys(taskFields)).toHaveLength(38);
+      expect(Object.keys(taskFields)).toHaveLength(39);
     });
 
     test('Note model should match OpenAPI spec', () => {

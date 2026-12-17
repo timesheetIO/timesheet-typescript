@@ -69,6 +69,7 @@ describe('Task Model Validation', () => {
         notes: [{ id: 'note-1', text: 'Test note' } as Note],
         duration: 28800000, // 8 hours in milliseconds
         durationBreak: 3600000, // 1 hour in milliseconds
+        durationBreakAutomatic: 1800000, // half of it deducted by the break rules
         salaryTotal: 400,
         salaryBreak: 50,
         expensesTotal: 150,
@@ -107,6 +108,7 @@ describe('Task Model Validation', () => {
       // Test calculated fields
       expect(task.duration).toBe(28800000);
       expect(task.durationBreak).toBe(3600000);
+      expect(task.durationBreakAutomatic).toBe(1800000);
       expect(task.salaryTotal).toBe(400);
       expect(task.expensesTotal).toBe(150);
       expect(task.mileage).toBe(25.5);
